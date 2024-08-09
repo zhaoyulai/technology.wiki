@@ -8,4 +8,4 @@ A TikTok Shop Affiliate Partner is an agency partner who provides all aspects of
 
 # What is [TikTok Affiliate Partner](https://www.shoplivex.com/blog/tiktok-shop-affiliate) - Expertise in Campaign Launch
 
-TikTok Affiliate Partner is expertise in TikTok video campaigns by collaborating with TikTok creators.
+TikTok Affiliate Partner is expertise in TikTok video campaigns by collaborating with TikTok creators. Sellers collaborate with TAP to cooperate with targeted creators in certain genre who can help promote specific products and generate more sales. 
